@@ -21,7 +21,4 @@ Cuentas corriente
 Cuentas CTS
 Tarjetas credimas
 
-
-OE :+1: 
-
-Alberto Fuentes
+`MYFUNCTION`
